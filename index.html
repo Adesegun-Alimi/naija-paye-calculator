@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naija Salary & PAYE Calculator | CodebyGideon</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Naija Salary & PAYE Calculator 🇳🇬</h1>
+
+    <form id="salaryForm">
+      <label for="grossIncome">Monthly Gross Income (₦)</label>
+      <input type="number" id="grossIncome" placeholder="Enter gross salary" required>
+      <button type="submit">Calculate</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>Salary Breakdown</h2>
+      <p><strong>Gross Salary:</strong> ₦<span id="gross"></span></p>
+      <p><strong>Pension (8%):</strong> ₦<span id="pension"></span></p>
+      <p><strong>NHF (2.5%):</strong> ₦<span id="nhf"></span></p>
+      <p><strong>Taxable Income:</strong> ₦<span id="taxable"></span></p>
+      <p><strong>PAYE (Tax):</strong> ₦<span id="paye"></span></p>
+      <p><strong>Net Salary:</strong> ₦<span id="net"></span></p>
+
+      <button id="downloadBtn">Download Payslip (PDF)</button>
+    </div>
+  </div>
+
+  <section class="info">
+    <h2>About This Calculator</h2>
+    <p>
+      This Naija Salary & PAYE Calculator helps Nigerian employees estimate their monthly take-home pay
+      after statutory deductions such as Pension (8%), NHF (2.5%), and PAYE tax based on the
+      <strong>Personal Income Tax Act (PITA)</strong>.
+    </p>
+    <p>
+      The PAYE (Pay As You Earn) system ensures that taxes are deducted directly from employees’ salaries.
+      Deductions like Pension and NHF are mandatory contributions that secure your retirement and housing benefits.
+    </p>
+
+    <h3>Disclaimer</h3>
+    <p>
+      This calculator provides an estimate based on current tax laws. For exact figures, confirm with your employer or tax authority.
+    </p>
+  </section>
+
+  <footer>
+    <p>Built with ❤️ by <strong>CodebyGideon</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
